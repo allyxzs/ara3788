@@ -1,0 +1,33 @@
+{
+ "n": 3788,
+ "name": "Ancient Calendars Rhythm & Rest Estimator",
+ "function": "estimates rhythm over ancient calendar cycles: active and rest totals, active share of the day and an effort score from your own hours",
+ "palette": "#e2e8f0",
+ "layout": "dial",
+ "port": 37880,
+ "defaults": [
+  6.0,
+  90.0,
+  8.0,
+  5.0
+ ],
+ "result": [
+  540.0,
+  720.0,
+  25.0,
+  120.0
+ ],
+ "inputs": [
+  "Active hours per day",
+  "Days",
+  "Rest hours per day",
+  "Intensity (1-10)"
+ ],
+ "outputs": [
+  "Active hours total",
+  "Rest hours total",
+  "Active share of day (%)",
+  "Effort score"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M18 24 H102 M26 24 L60 10 L94 24 M30 38 V88 M48 38 V88 M66 38 V88 M84 38 V88 M18 100 H102 M24 88 H96\" stroke=\"#e2e8f0\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg>"
+}
